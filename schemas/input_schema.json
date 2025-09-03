@@ -1,0 +1,12 @@
+﻿{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Retail Demand Forecast Input",
+  "type": "object",
+  "additionalProperties": true,
+  "properties": {
+    "date": { "type": "string", "format": "date" },
+    "store": { "type": "integer" },
+    "item": { "type": "integer" },
+    "sales": { "type": "number" }
+  }
+}
